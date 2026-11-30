@@ -1,0 +1,214 @@
+[
+  {
+    "name": "Scholar AI - RAG Query Workflow",
+    "nodes": [
+      {
+        "parameters": {
+          "httpMethod": "POST",
+          "path": "scholar-chat",
+          "responseMode": "responseNode",
+          "options": {}
+        },
+        "id": "node-webhook-query",
+        "name": "Webhook - Student Question",
+        "type": "n8n-nodes-base.webhook",
+        "typeVersion": 2,
+        "position": [220, 300],
+        "webhookId": "scholar-chat-webhook"
+      },
+      {
+        "parameters": {
+          "jsCode": "// Validate and extract question from webhook body\nconst body = $input.item.json.body || $input.item.json;\nconst question = (body.question || '').trim();\n\nif (!question) {\n  return [{\n    json: {\n      error: true,\n      message: 'Field \"question\" is required',\n      status: 400\n    }\n  }];\n}\n\nreturn [{\n  json: {\n    question: question,\n    top_k: body.top_k || 5,\n    valid: true\n  }\n}];"
+        },
+        "id": "node-validate-question",
+        "name": "Validate Question",
+        "type": "n8n-nodes-base.code",
+        "typeVersion": 2,
+        "position": [440, 300]
+      },
+      {
+        "parameters": {
+          "conditions": {
+            "options": {
+              "caseSensitive": false
+            },
+            "conditions": [
+              {
+                "id": "cond-valid",
+                "leftValue": "={{ $json.valid }}",
+                "rightValue": true,
+                "operator": {
+                  "type": "boolean",
+                  "operation": "equals"
+                }
+              }
+            ],
+            "combinator": "and"
+          }
+        },
+        "id": "node-if-valid",
+        "name": "Is Valid?",
+        "type": "n8n-nodes-base.if",
+        "typeVersion": 2,
+        "position": [660, 300]
+      },
+      {
+        "parameters": {
+          "method": "POST",
+          "url": "http://host.docker.internal:5006/query",
+          "sendHeaders": true,
+          "headerParameters": {
+            "parameters": [
+              {
+                "name": "Content-Type",
+                "value": "application/json"
+              }
+            ]
+          },
+          "sendBody": true,
+          "bodyParameters": {
+            "parameters": [
+              {
+                "name": "question",
+                "value": "={{ $json.question }}"
+              },
+              {
+                "name": "top_k",
+                "value": "={{ $json.top_k }}"
+              }
+            ]
+          },
+          "options": {
+            "timeout": 120000,
+            "response": {
+              "response": {
+                "responseFormat": "json"
+              }
+            }
+          }
+        },
+        "id": "node-call-query-server",
+        "name": "Call Query Server",
+        "type": "n8n-nodes-base.httpRequest",
+        "typeVersion": 4.2,
+        "position": [880, 220]
+      },
+      {
+        "parameters": {
+          "jsCode": "// Format the RAG result into clean response JSON\nconst r = $input.item.json;\n\nif (r.error) {\n  return [{ json: {\n    success: false,\n    error: r.error,\n    question: r.question || ''\n  }}];\n}\n\nreturn [{ json: {\n  success: true,\n  question:   r.question,\n  answer:     r.answer,\n  not_found:  r.not_found,\n  sources:    (r.sources || []).map(s => ({\n    book_page: s.book_page,\n    chapter:   s.chapter || '',\n    document:  s.document || 'Object-Oriented Modeling and Design with UML',\n    excerpt:   s.excerpt,\n    relevance_score: s.relevance_score !== undefined ? s.relevance_score : (s.distance !== undefined ? parseFloat((1 - s.distance).toFixed(4)) : null)\n  })),\n  latency_ms: r.latency_ms,\n  model:      r.model,\n  chunks_retrieved: r.chunks_retrieved\n}}];"
+        },
+        "id": "node-format-response",
+        "name": "Format Response",
+        "type": "n8n-nodes-base.code",
+        "typeVersion": 2,
+        "position": [1100, 220]
+      },
+      {
+        "parameters": {
+          "jsCode": "// Build 400 error response for invalid input\nconst inp = $input.item.json;\nreturn [{ json: {\n  success: false,\n  error: inp.message || 'Invalid request',\n  status: inp.status || 400\n}}];"
+        },
+        "id": "node-error-response",
+        "name": "Error Response",
+        "type": "n8n-nodes-base.code",
+        "typeVersion": 2,
+        "position": [880, 400]
+      },
+      {
+        "parameters": {
+          "respondWith": "json",
+          "responseBody": "={{ JSON.stringify($json) }}",
+          "options": {
+            "responseCode": "={{ $json.success === false ? 400 : 200 }}"
+          }
+        },
+        "id": "node-respond",
+        "name": "Respond to Webhook",
+        "type": "n8n-nodes-base.respondToWebhook",
+        "typeVersion": 1,
+        "position": [1320, 300]
+      }
+    ],
+    "connections": {
+      "Webhook - Student Question": {
+        "main": [
+          [
+            {
+              "node": "Validate Question",
+              "type": "main",
+              "index": 0
+            }
+          ]
+        ]
+      },
+      "Validate Question": {
+        "main": [
+          [
+            {
+              "node": "Is Valid?",
+              "type": "main",
+              "index": 0
+            }
+          ]
+        ]
+      },
+      "Is Valid?": {
+        "main": [
+          [
+            {
+              "node": "Call Query Server",
+              "type": "main",
+              "index": 0
+            }
+          ],
+          [
+            {
+              "node": "Error Response",
+              "type": "main",
+              "index": 0
+            }
+          ]
+        ]
+      },
+      "Call Query Server": {
+        "main": [
+          [
+            {
+              "node": "Format Response",
+              "type": "main",
+              "index": 0
+            }
+          ]
+        ]
+      },
+      "Format Response": {
+        "main": [
+          [
+            {
+              "node": "Respond to Webhook",
+              "type": "main",
+              "index": 0
+            }
+          ]
+        ]
+      },
+      "Error Response": {
+        "main": [
+          [
+            {
+              "node": "Respond to Webhook",
+              "type": "main",
+              "index": 0
+            }
+          ]
+        ]
+      }
+    },
+    "active": true,
+    "settings": {
+      "executionOrder": "v1"
+    },
+    "meta": {
+      "instanceId": "scholar-ai-local"
+    }
+  }
+]

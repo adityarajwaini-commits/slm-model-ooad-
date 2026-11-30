@@ -1,0 +1,108 @@
+{
+  "total_chunks": 493,
+  "questions_tested": 10,
+  "passed": 10,
+  "avg_latency_ms": 2280.3,
+  "tests": [
+    {
+      "test_num": 1,
+      "question": "What is an object in object-oriented modeling and what does identity mean?",
+      "book_page": "1",
+      "pdf_page": 20,
+      "chapter": "Chapter 22: ",
+      "latency_ms": 2200.7,
+      "distance": 173.7017,
+      "status": "PASS"
+    },
+    {
+      "test_num": 2,
+      "question": "What are the three models used to describe an object-oriented system?",
+      "book_page": "6",
+      "pdf_page": 25,
+      "chapter": "Chapter 1: Introduction",
+      "latency_ms": 3360.4,
+      "distance": 139.9293,
+      "status": "PASS"
+    },
+    {
+      "test_num": 3,
+      "question": "What is the difference between a link and an association?",
+      "book_page": "27",
+      "pdf_page": 46,
+      "chapter": "Chapter 3: Class Modeling",
+      "latency_ms": 2160.5,
+      "distance": 181.0486,
+      "status": "PASS"
+    },
+    {
+      "test_num": 4,
+      "question": "How is multiplicity defined in associations and what does zero or one signify?",
+      "book_page": "30",
+      "pdf_page": 49,
+      "chapter": "Chapter 3: Class Modeling",
+      "latency_ms": 2179.6,
+      "distance": 181.0977,
+      "status": "PASS"
+    },
+    {
+      "test_num": 5,
+      "question": "What is an abstract class and how is it used in generalization hierarchies?",
+      "book_page": "37",
+      "pdf_page": 56,
+      "chapter": "Chapter 3: Class Modeling",
+      "latency_ms": 2186.2,
+      "distance": 230.6196,
+      "status": "PASS"
+    },
+    {
+      "test_num": 6,
+      "question": "What are nested states and state generalization in UML state machines?",
+      "book_page": "preface_p8",
+      "pdf_page": 8,
+      "chapter": "Chapter 6: ",
+      "latency_ms": 2165.8,
+      "distance": 262.2081,
+      "status": "PASS"
+    },
+    {
+      "test_num": 7,
+      "question": "What is an actor in use case models and how does it interact with the system?",
+      "book_page": "6",
+      "pdf_page": 25,
+      "chapter": "Chapter 1: Introduction",
+      "latency_ms": 2157.8,
+      "distance": 282.6473,
+      "status": "PASS"
+    },
+    {
+      "test_num": 8,
+      "question": "What is the primary concern and goal of domain analysis?",
+      "book_page": "5",
+      "pdf_page": 24,
+      "chapter": "Chapter 1: Introduction",
+      "latency_ms": 2151.2,
+      "distance": 369.8647,
+      "status": "PASS"
+    },
+    {
+      "test_num": 9,
+      "question": "What are the recommendations for design optimization during class design?",
+      "book_page": "5",
+      "pdf_page": 24,
+      "chapter": "Chapter 1: Introduction",
+      "latency_ms": 2108.1,
+      "distance": 228.1488,
+      "status": "PASS"
+    },
+    {
+      "test_num": 10,
+      "question": "Why should developers separate policy and implementation methods for code reuse?",
+      "book_page": "8",
+      "pdf_page": 27,
+      "chapter": "Chapter 1: Introduction",
+      "latency_ms": 2132.2,
+      "distance": 261.8268,
+      "status": "PASS"
+    }
+  ]
+}

@@ -1,0 +1,98 @@
+[
+  {
+    "id": "Q1",
+    "question": "What is an association class in UML?",
+    "topic": "Class Modeling",
+    "expected_in_scope": true,
+    "passed": true,
+    "latency_sec": 11.88,
+    "not_found": false,
+    "citations": [
+      "p.427",
+      "p.33",
+      "p.312"
+    ],
+    "sources_count": 3,
+    "answer": "An association class in UML is an association that is also a class. It describes the links of an association with attributes [Page 427]. Instances of an association class derive their identity from instances of the related classes, just like a regular class. Association classes can have attributes and operations, and they can participate in other associations [Page 33]."
+  },
+  {
+    "id": "Q2",
+    "question": "Explain state generalization in state diagrams.",
+    "topic": "State Modeling",
+    "expected_in_scope": true,
+    "passed": true,
+    "latency_sec": 6.11,
+    "not_found": false,
+    "citations": [
+      "p.123",
+      "p.125",
+      "p.105"
+    ],
+    "sources_count": 3,
+    "answer": "State generalization in state diagrams refers to the process of creating a state diagram for a superclass that includes the state diagrams of all its subclasses. This allows for a more generalized view of the system's behavior, where the superclass's state diagram encompasses the states of its subclasses. Essentially, the superclass's state diagram abstracts the common behaviors and states of its subclasses, making it easier to understand the overall system dynamics without having to detail each subclass individually. [Page 123]"
+  },
+  {
+    "id": "Q3",
+    "question": "What is the difference between include and extend relationships in use case diagrams?",
+    "topic": "Interaction Modeling",
+    "expected_in_scope": true,
+    "passed": true,
+    "latency_sec": 6.49,
+    "not_found": false,
+    "citations": [
+      "p.151",
+      "p.148",
+      "p.149"
+    ],
+    "sources_count": 3,
+    "answer": "The include and extend relationships in use case diagrams both factor behavior into smaller pieces, but they differ in how they incorporate the added behavior. The include relationship implies that the included behavior is a necessary part of a configured system, even if it's not always executed [Page 148]. On the other hand, the extend relationship implies that a system without the added behavior would still be meaningful, even if there's no intention to configure it that way [Page 151]. In essence, include relationships make the included behavior essential, while extend relationships make the added behavior optional and can be omitted without affecting the core functionality [Page 151]."
+  },
+  {
+    "id": "Q4",
+    "question": "What are the stages of domain analysis according to the textbook?",
+    "topic": "Domain Analysis",
+    "expected_in_scope": true,
+    "passed": true,
+    "latency_sec": 5.88,
+    "not_found": false,
+    "citations": [
+      "p.181",
+      "p.182",
+      "p.234"
+    ],
+    "sources_count": 3,
+    "answer": "According to the textbook, domain analysis involves two substages: domain analysis (covered in Chapter 12) and application analysis (covered in the next chapter). Domain analysis focuses on understanding the real-world essence of a problem, while application analysis incorporates major application artifacts that are important, visible to users, and must be approved by them. [Page 181, Page 182]"
+  },
+  {
+    "id": "Q5",
+    "question": "What is the purpose of the Object Constraint Language (OCL)?",
+    "topic": "Advanced Modeling",
+    "expected_in_scope": true,
+    "passed": true,
+    "latency_sec": 5.57,
+    "not_found": false,
+    "citations": [
+      "p.434",
+      "p.77",
+      "p.429"
+    ],
+    "sources_count": 3,
+    "answer": "The Object Constraint Language (OCL) is used to define constraints that restrict the values elements can assume in object-oriented modeling. It can be used in conjunction with natural language or formal languages like OCL to specify conditions on objects, classes, attributes, associations, and generalization sets [Page 77]."
+  },
+  {
+    "id": "Q6",
+    "question": "How do quantum computers execute Shor's algorithm?",
+    "topic": "Out of Scope (Physics/Quantum)",
+    "expected_in_scope": false,
+    "passed": true,
+    "latency_sec": 4.87,
+    "not_found": true,
+    "citations": [
+      "p.274",
+      "p.297",
+      "p.381"
+    ],
+    "sources_count": 3,
+    "answer": "I could not find this in the textbook."
+  }
+]

@@ -1,0 +1,445 @@
+{
+  "benchmark": "Scholar AI RAG n8n Webhook Benchmark",
+  "timestamp": "2026-11-30T22:28:10",
+  "webhook_url": "http://localhost:5678/webhook/scholar-chat",
+  "summary": {
+    "total": 13,
+    "passed": 13,
+    "failed": 0,
+    "in_scope_pass": "10/10",
+    "out_scope_pass": "3/3",
+    "avg_latency_ms": 6465,
+    "total_time_ms": 85035
+  },
+  "results": [
+    {
+      "index": 1,
+      "question": "What is an object in object-oriented modeling?",
+      "scope": "in",
+      "chapter": 1,
+      "answer": "In object-oriented modeling, an object is a concept, abstraction, or thing with identity that has meaning for an application [Page 21]. Objects often appear as proper nouns or specific references in problem descriptions and discussions with users. They can have real-world counterparts or be conceptual entities, depending on the problem being modeled. The choice of objects depends on judgment and the nature of the problem, and there can be many correct representations of objects [Page 21].",
+      "not_found": false,
+      "passed": true,
+      "reason": "answered",
+      "sources": [
+        {
+          "book_page": "1",
+          "excerpt": "Introduction Object-oriented modeling and design is a way of thinking about problems using models organized around real-world concepts. The fundamental construct is the object, which combines both dat…",
+          "relevance_score": 0.5829
+        },
+        {
+          "book_page": "21",
+          "excerpt": "You should master the material in this chapter before proceeding in the book. 3.1 Object and Class Concepts 3.1.1 Objects The purpose of class modeling is to describe objects. For example, Joe Smith,…",
+          "relevance_score": 0.5484
+        },
+        {
+          "book_page": "preface_p14",
+          "excerpt": "OO technology has truly become part of the computing mainstream. OO technology is no longer the exception; rather it is the usual practice. What You Will Find This book presents an object-oriented app…",
+          "relevance_score": 0.4882
+        }
+      ],
+      "latency_ms": {
+        "embed": 2128,
+        "retrieve": 30,
+        "generate": 3793,
+        "total": 5952
+      }
+    },
+    {
+      "index": 2,
+      "question": "What is a class diagram and what does it show?",
+      "scope": "in",
+      "chapter": 2,
+      "answer": "A class diagram is a graphic representation that shows classes and their relationships, thereby describing possible objects [Page 23]. It is used to represent the structure of applications and is useful for both abstract modeling and designing actual programs. Class diagrams are concise, easy to understand, and work well in practice. They correspond to an infinite set of object diagrams, which show individual objects and their relationships [Page 23].",
+      "not_found": false,
+      "passed": true,
+      "reason": "answered",
+      "sources": [
+        {
+          "book_page": "23",
+          "excerpt": "Class diagrams provide a graphic notation for modeling classes and their relationships, thereby describing possible objects. Class diagrams are useful both for abstract modeling and for designing actu…",
+          "relevance_score": 0.6513
+        },
+        {
+          "book_page": "428",
+          "excerpt": "class diagram a graphic representation that describes classes and their relationships, thereby describing possible objects. (Contrast with object diagram.) class model a description of the structure o…",
+          "relevance_score": 0.5666
+        },
+        {
+          "book_page": "125",
+          "excerpt": "Subclass state diagrams should concentrate on attributes unique to the subclasses. (Section 6.6) 6.8 Chapter Summary A class model describes the objects, values, and links that can exist in a system.…",
+          "relevance_score": 0.5005
+        }
+      ],
+      "latency_ms": {
+        "embed": 2211,
+        "retrieve": 36,
+        "generate": 3708,
+        "total": 5955
+      }
+    },
+    {
+      "index": 3,
+      "question": "What is an association in UML class diagrams?",
+      "scope": "in",
+      "chapter": 2,
+      "answer": "In UML class diagrams, an association represents a relationship between two or more classes. It is described as a group of links with common structure and semantics [Page 427]. The UML notation for an association is a line between classes, which may consist of several line segments [Page 427]. Associations are used to model the interactions and dependencies between classes [Page 312].",
+      "not_found": false,
+      "passed": true,
+      "reason": "answered",
+      "sources": [
+        {
+          "book_page": "427",
+          "excerpt": "assembly (for an aggregation) a class of objects that is composed of part objects. association a description of a group of links with common structure and common semantics. The UML notation is a line…",
+          "relevance_score": 0.7315
+        },
+        {
+          "book_page": "312",
+          "excerpt": "Do this only if you have a compelling reason. Associations are a key concept in UML class modeling, but are poorly supported by most programming languages. Nevertheless, you should keep your thinking…",
+          "relevance_score": 0.652
+        },
+        {
+          "book_page": "33",
+          "excerpt": "If you omit these annotations, then the association has at most one link for a pair of objects. Note that the {ordered} and the {sequence} annotations are the same, except that the rst disallows dupl…",
+          "relevance_score": 0.6441
+        }
+      ],
+      "latency_ms": {
+        "embed": 2063,
+        "retrieve": 34,
+        "generate": 3625,
+        "total": 5722
+      }
+    },
+    {
+      "index": 4,
+      "question": "What is the difference between aggregation and composition in UML?",
+      "scope": "in",
+      "chapter": 4,
+      "answer": "In UML, aggregation and composition are two forms of part-whole relationships used to model the structure of objects. \n\nAggregation is a general form of association where a whole can have multiple parts, and these parts can be reused in other wholes. [Page 67] For example, a lawn mower consists of a blade, an engine, many wheels, and a deck, where these components can be used in different lawn mower designs. \n\nComposition, on the other hand, is a more restrictive form of aggregation with two additional constraints. A constituent part can belong to at most one assembly, and once a part has been assigned to an assembly, it has a coincident lifetime with the assembly. This implies ownership of the parts by the whole, meaning deletion of the assembly triggers the deletion of all its constituent parts. [Page 68] For instance, a company consists of divisions, which in turn consist of departments; a company is indirectly composed of departments. A company is not composed of its employees because company and person are independent objects of equal stature. \n\nIn summary, aggregation allows parts to be shared across multiple wholes, while composition ensures that parts are owned by a whole and can be deleted together. [Page 68]",
+      "not_found": false,
+      "passed": true,
+      "reason": "answered",
+      "sources": [
+        {
+          "book_page": "428",
+          "excerpt": "(Contrast with nested state.) composition a form of aggregation with two additional constraints. A part can belong to at most one assembly. Furthermore, once a part has been assigned an assembly, it h…",
+          "relevance_score": 0.6584
+        },
+        {
+          "book_page": "163",
+          "excerpt": "■ Object aggregation. Aggregation is a special form of association with additional properties, most notably transitivity and antisymmetry. The UML has two forms of object aggregation: a general form c…",
+          "relevance_score": 0.6536
+        },
+        {
+          "book_page": "67",
+          "excerpt": "In Figure 4.9 a lawn mower consists of one blade, one engine, many wheels, and one deck. The manufacturing process is flexible and largely combines standard parts, so blades, engines, wheels, and deck…",
+          "relevance_score": 0.5841
+        }
+      ],
+      "latency_ms": {
+        "embed": 2096,
+        "retrieve": 29,
+        "generate": 5907,
+        "total": 8032
+      }
+    },
+    {
+      "index": 5,
+      "question": "What is a state machine and how is it used in UML?",
+      "scope": "in",
+      "chapter": 5,
+      "answer": "A state machine in UML is a diagram that describes the common behavior of objects in a class, detailing their states and transitions [Page 105]. It consists of state diagrams for each class, which include important temporal behavior. These state diagrams match on their interfaces—events and guard conditions [Page 105]. State machines are used to model the dynamic behavior of systems and are often described as recognizers or generators of formal languages [Page 111]. They are fundamental in computer science and can be extended with local variables and recursion [Page 111]. State machines are invoked in UML using a local state name followed by a colon and the submachine name [Page 438]. They are used to simplify state diagrams by nesting states or using submachine diagrams [Page 111].",
+      "not_found": false,
+      "passed": true,
+      "reason": "answered",
+      "sources": [
+        {
+          "book_page": "437",
+          "excerpt": "state an abstraction of the values and links of an object. The UML notation is a rounded box containing an optional state name. (Contrast with event.)",
+          "relevance_score": 0.5371
+        },
+        {
+          "book_page": "105",
+          "excerpt": "A state diagram describes the common behavior for the objects in a class; as each object has its own values and links, so too each object has its own state or position in the state diagram. The state…",
+          "relevance_score": 0.4906
+        },
+        {
+          "book_page": "111",
+          "excerpt": "Figure 6.3 elaborates the dispense state with a lower-level state diagram called a submachine. A submachine is a state diagram that may be invoked as part of another state diagram. The UML notation fo…",
+          "relevance_score": 0.4622
+        }
+      ],
+      "latency_ms": {
+        "embed": 2088,
+        "retrieve": 40,
+        "generate": 4863,
+        "total": 6990
+      }
+    },
+    {
+      "index": 6,
+      "question": "What is a sequence diagram and what does it model?",
+      "scope": "in",
+      "chapter": 6,
+      "answer": "A sequence diagram is a type of interaction diagram that shows the sequence of messages between objects in a system. It models the interaction between actors and the system to perform use cases. Each actor and the system is represented by a vertical line called a lifeline, and each message is shown as a horizontal arrow from the sender to the receiver. The sequence of messages is displayed from top to bottom, but the timing is not shown [Page 137].",
+      "not_found": false,
+      "passed": true,
+      "reason": "answered",
+      "sources": [
+        {
+          "book_page": "137",
+          "excerpt": "A sequence diagram shows the participants in an interaction and the sequence of messages among them. A sequence diagram shows the interaction of a system with its actors to perform all or part of a us…",
+          "relevance_score": 0.6263
+        },
+        {
+          "book_page": "140",
+          "excerpt": "■ Abstract the scenarios into sequence diagrams. The sequence diagrams clearly show the contribution of each actor. It is important to separate the contribution of each actor as a prelude to organizin…",
+          "relevance_score": 0.5681
+        },
+        {
+          "book_page": "140",
+          "excerpt": "7.2.3 Guidelines for Sequence Models The sequence model adds detail and elaborates the informal themes of use cases. There are two kinds of sequence models. Scenarios document a sequence of events wit…",
+          "relevance_score": 0.5185
+        }
+      ],
+      "latency_ms": {
+        "embed": 2078,
+        "retrieve": 24,
+        "generate": 3747,
+        "total": 5849
+      }
+    },
+    {
+      "index": 7,
+      "question": "What is a use case and how is it written?",
+      "scope": "in",
+      "chapter": 7,
+      "answer": "A use case is a coherent piece of functionality that a system can provide by interacting with actors. It represents a slice of the system's overall functionality. Use cases are written to describe fundamentally different ways an actor can use the system, such as buying a beverage, performing scheduled maintenance, making repairs, or loading items into a vending machine [Page 133, Page 218]. They are not formal mechanisms but are used to identify and organize system functionality from a user-centered perspective. Use cases are informal and can be structured into smaller fragments for larger systems [Page 136]. [Page 136]",
+      "not_found": false,
+      "passed": true,
+      "reason": "answered",
+      "sources": [
+        {
+          "book_page": "136",
+          "excerpt": "■ Relate use cases and actors. Every use case should have at least one actor, and every actor should participate in at least one use case. A use case may involve several actors, and an actor may parti…",
+          "relevance_score": 0.5164
+        },
+        {
+          "book_page": "218",
+          "excerpt": "13.1.3 Finding Use Cases For each actor, list the fundamentally different ways in which the actor uses the system. Each of these ways is a use case. The use cases partition the functionality of a syst…",
+          "relevance_score": 0.5142
+        },
+        {
+          "book_page": "133",
+          "excerpt": "A use case is a coherent piece of functionality that a system can provide by interacting with actors. ■ Buy a beverage. The vending machine delivers a beverage after a customer selects and pays for it…",
+          "relevance_score": 0.4898
+        }
+      ],
+      "latency_ms": {
+        "embed": 2082,
+        "retrieve": 13,
+        "generate": 4345,
+        "total": 6439
+      }
+    },
+    {
+      "index": 8,
+      "question": "What is the difference between analysis and design in software development?",
+      "scope": "in",
+      "chapter": 14,
+      "answer": "In software development, analysis and design serve different purposes. Analysis addresses the \"what\" of an application, focusing on understanding the problem and requirements [Page 300]. Design, on the other hand, addresses the \"how\" of the application, focusing on the practical and maintainable solution [Page 300]. Analysis provides a comprehensive understanding of the application, while design refines this understanding into a practical solution. Typically, the simplest and best approach is to carry the analysis classes forward into design, where design becomes a process of adding detail and making fine decisions [Page 298].",
+      "not_found": false,
+      "passed": true,
+      "reason": "answered",
+      "sources": [
+        {
+          "book_page": "300",
+          "excerpt": "Analysis addresses the what of an application; design addresses the how. Once you have a thorough understanding of an application from analysis, you are ready to deal with the details of building a pr…",
+          "relevance_score": 0.6121
+        },
+        {
+          "book_page": "298",
+          "excerpt": "A development process provides a basis for the organized production of software. Analysis: Design: System Conception Domain Analysis Application Analysis Problem Statement Generate requests Build mode…",
+          "relevance_score": 0.4711
+        },
+        {
+          "book_page": "270",
+          "excerpt": "You could prepare the design model in a completely different manner, with entirely new classes. Most of the time, however, the simplest and best approach is to carry the analysis classes directly into…",
+          "relevance_score": 0.465
+        }
+      ],
+      "latency_ms": {
+        "embed": 2083,
+        "retrieve": 27,
+        "generate": 4061,
+        "total": 6171
+      }
+    },
+    {
+      "index": 9,
+      "question": "How is inheritance implemented in object-oriented programming languages?",
+      "scope": "in",
+      "chapter": 18,
+      "answer": "Inheritance in object-oriented programming languages is implemented differently. For example, in Java, all objects share a common ancestor, the Object class. This common basis allows for the manipulation of objects at a generic level, such as forming collections of otherwise unrelated types. Inheritance in Java is not used for implementation inheritance, which can lead to incorrect behavior. Instead, inheritance is used to provide a superclass/subclass relationship when the generalization relationship is semantically valid. [Page 325]",
+      "not_found": false,
+      "passed": true,
+      "reason": "answered",
+      "sources": [
+        {
+          "book_page": "384",
+          "excerpt": "■ Delegate. Sometimes it appears that use of inheritance would increase code reuse within a program, when a true superclass/subclass relationship does not exist. Do not give in to the temptation to us…",
+          "relevance_score": 0.5426
+        },
+        {
+          "book_page": "287",
+          "excerpt": "Sometimes programmers use inheritance as an implementation technique with no intention of guaranteeing the same behavior. It often happens that an existing class already implements some of the behavio…",
+          "relevance_score": 0.5413
+        },
+        {
+          "book_page": "325",
+          "excerpt": "Although both would appear as Shapes, when their draw() method is invoked, each will polymorphically manifest its proper behavior. In Java, Shape s1 = new Circle(); Shape s2 = new Square(); s1.draw();…",
+          "relevance_score": 0.5218
+        }
+      ],
+      "latency_ms": {
+        "embed": 2100,
+        "retrieve": 37,
+        "generate": 3947,
+        "total": 6084
+      }
+    },
+    {
+      "index": 10,
+      "question": "What is iterative development in the context of object-oriented methodology?",
+      "scope": "in",
+      "chapter": 20,
+      "answer": "Iterative development in the context of object-oriented methodology is the best choice for most applications because it gracefully responds to change and minimizes the risk of failure [Page 171]. This approach is characterized by a series of steps or iterations where each iteration provides a better approximation to the desired system than the previous one. It is an iterative process that acknowledges the inherent uncertainty and the need for revisiting and improving early stages of a project [Page 395]. This approach allows for early feedback from management and business users, making it a flexible and responsive method for software development [Page 171].",
+      "not_found": false,
+      "passed": true,
+      "reason": "answered",
+      "sources": [
+        {
+          "book_page": "395",
+          "excerpt": "Iterative Development A written presentation, such as this book, might seem to imply a linear process, but that is an unintended artifact of the medium. Software development is by its very nature iter…",
+          "relevance_score": 0.6326
+        },
+        {
+          "book_page": "393",
+          "excerpt": "Iterative Development 395 Chapter 22 Managing Modeling 403 Chapter 23 Legacy Systems 423 At this point, you have read and hopefully have learned from the rst three parts of the book. You are now fami…",
+          "relevance_score": 0.6063
+        },
+        {
+          "book_page": "171",
+          "excerpt": "Iterative development is the best choice for most applications because it gracefully responds to change and minimizes risk of failure. Management and business users get early feedback about progress.…",
+          "relevance_score": 0.5901
+        }
+      ],
+      "latency_ms": {
+        "embed": 2047,
+        "retrieve": 41,
+        "generate": 4178,
+        "total": 6266
+      }
+    },
+    {
+      "index": 11,
+      "question": "What is the time complexity of QuickSort?",
+      "scope": "out",
+      "chapter": null,
+      "answer": "I could not find this in the textbook.",
+      "not_found": true,
+      "passed": true,
+      "reason": "correctly declined",
+      "sources": [
+        {
+          "book_page": "275",
+          "excerpt": "■ Computational complexity. How does processor time increase as a function of data structure size? Don’t worry about small factors in efficiency. For example, an extra level of indirection is insignif…",
+          "relevance_score": 0.4411
+        },
+        {
+          "book_page": "260",
+          "excerpt": "Usually, the hardest problem with simulations is providing adequate performance. In an ideal world, an arbitrary number of parallel processors would execute the simulation in an exact analogy to the r…",
+          "relevance_score": 0.2419
+        },
+        {
+          "book_page": "297",
+          "excerpt": "Explicitly state any assumptions you make. 15.20 (3) In selecting an algorithm, it may be important to evaluate its resource requirements. How does the time required to execute the following algorithm…",
+          "relevance_score": 0.2201
+        }
+      ],
+      "latency_ms": {
+        "embed": 2096,
+        "retrieve": 31,
+        "generate": 9052,
+        "total": 11179
+      }
+    },
+    {
+      "index": 12,
+      "question": "Explain how blockchain technology works.",
+      "scope": "out",
+      "chapter": null,
+      "answer": "I could not find this in the textbook.",
+      "not_found": true,
+      "passed": true,
+      "reason": "correctly declined",
+      "sources": [
+        {
+          "book_page": "176",
+          "excerpt": "We have no real motivation to develop ATM software, other than to demonstrate the techniques in this book. ■ How will it work? We will adopt a three-tier architecture to separate the user interface fr…",
+          "relevance_score": 0.2099
+        },
+        {
+          "book_page": "261",
+          "excerpt": "The steps in designing an information system are as follows. ■ Map the class model to database structures. See Chapter 19 for advice. ■ Determine the units of concurrency—that is, the resources that i…",
+          "relevance_score": 0.2091
+        },
+        {
+          "book_page": "188",
+          "excerpt": "BankComputer—the computer owned by a bank that interfaces with the ATM network and the bank’s own cashier stations. A bank may have its own internal computers to process accounts, but we are concerned…",
+          "relevance_score": 0.2053
+        }
+      ],
+      "latency_ms": {
+        "embed": 2086,
+        "retrieve": 31,
+        "generate": 2564,
+        "total": 4682
+      }
+    },
+    {
+      "index": 13,
+      "question": "What are the layers of the TCP/IP model?",
+      "scope": "out",
+      "chapter": null,
+      "answer": "I could not find this in the textbook.",
+      "not_found": true,
+      "passed": true,
+      "reason": "correctly declined",
+      "sources": [
+        {
+          "book_page": "246",
+          "excerpt": "One difference between layers and partitions is that layers vary in their level of abstraction. In contrast, partitions merely divide a system into pieces, all of which have a similar level of abstrac…",
+          "relevance_score": 0.2973
+        },
+        {
+          "book_page": "245",
+          "excerpt": "A client-server relationship exists between upper layers (users of services) and lower layers (providers of services). In an interactive graphics system, for example, windows are made from screen oper…",
+          "relevance_score": 0.2961
+        },
+        {
+          "book_page": "245",
+          "excerpt": "interfaces. Communications cycles can occur that are hard to understand and liable to subtle design errors. Look for client-server decompositions whenever possible, because a one-way interaction is mu…",
+          "relevance_score": 0.2677
+        }
+      ],
+      "latency_ms": {
+        "embed": 2074,
+        "retrieve": 37,
+        "generate": 2613,
+        "total": 4723
+      }
+    }
+  ]
+}

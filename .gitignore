@@ -1,0 +1,25 @@
+# Node dependencies
+node_modules/
+frontend/node_modules/
+frontend/dist/
+frontend/.vite/
+
+# Python cache & virtual environments
+__pycache__/
+*.py[cod]
+*$py.class
+*.env.local
+.venv/
+venv/
+ENV/
+
+# System and logs
+*.log
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Temporary scratch files
+scratch/
+tmp/

@@ -1,0 +1,130 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
+  --color-navy-50: #f0f4ff;
+  --color-navy-100: #e0e9ff;
+  --color-navy-200: #c2d2ff;
+  --color-navy-300: #93b0ff;
+  --color-navy-400: #5b84f7;
+  --color-navy-500: #2f5fe8;
+  --color-navy-600: #1a44d1;
+  --color-navy-700: #1535aa;
+  --color-navy-800: #162d85;
+  --color-navy-900: #0f1d5c;
+  --color-navy-950: #0a1340;
+  --color-slate-25: #f8f9fb;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html, body, #root {
+  height: 100%;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
+  background-color: #f8f9fb;
+  color: #0f1d5c;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* Scrollbar styling */
+::-webkit-scrollbar {
+  width: 5px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: #c2d2ff;
+  border-radius: 10px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #93b0ff;
+}
+
+/* Prose styling for markdown */
+.prose-scholar {
+  color: #1535aa;
+}
+.prose-scholar h1, .prose-scholar h2, .prose-scholar h3, .prose-scholar h4 {
+  color: #0f1d5c;
+  font-weight: 600;
+  margin: 1em 0 0.5em;
+}
+.prose-scholar p {
+  line-height: 1.75;
+  margin: 0.75em 0;
+}
+.prose-scholar ul, .prose-scholar ol {
+  padding-left: 1.5em;
+  margin: 0.5em 0;
+}
+.prose-scholar li {
+  margin: 0.3em 0;
+  line-height: 1.65;
+}
+.prose-scholar code {
+  background: #e0e9ff;
+  color: #1535aa;
+  border-radius: 4px;
+  padding: 0.15em 0.4em;
+  font-size: 0.875em;
+  font-family: "JetBrains Mono", "Fira Code", monospace;
+}
+.prose-scholar pre {
+  background: #0f1d5c;
+  color: #e0e9ff;
+  border-radius: 10px;
+  padding: 1em;
+  overflow-x: auto;
+  margin: 1em 0;
+}
+.prose-scholar pre code {
+  background: transparent;
+  color: inherit;
+  padding: 0;
+}
+.prose-scholar table {
+  border-collapse: collapse;
+  width: 100%;
+  margin: 1em 0;
+}
+.prose-scholar th {
+  background: #e0e9ff;
+  color: #0f1d5c;
+  font-weight: 600;
+  padding: 0.6em 1em;
+  text-align: left;
+  border: 1px solid #c2d2ff;
+}
+.prose-scholar td {
+  padding: 0.5em 1em;
+  border: 1px solid #e0e9ff;
+  color: #162d85;
+}
+.prose-scholar tr:nth-child(even) td {
+  background: #f0f4ff;
+}
+.prose-scholar blockquote {
+  border-left: 3px solid #5b84f7;
+  margin: 1em 0;
+  padding: 0.5em 1em;
+  background: #f0f4ff;
+  border-radius: 0 8px 8px 0;
+  color: #1535aa;
+}
+.prose-scholar strong {
+  color: #0f1d5c;
+  font-weight: 600;
+}
+.prose-scholar a {
+  color: #2f5fe8;
+  text-decoration: underline;
+  text-decoration-color: #93b0ff;
+}

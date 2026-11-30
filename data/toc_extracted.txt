@@ -1,0 +1,397 @@
+
+--- PDF Page 8 ---
+Contents
+vii
+Chapter 6
+Advanced State Modeling
+110
+6.1
+Nested State Diagrams, 110
+6.2
+Nested States, 111
+6.3
+Signal Generalization, 114
+6.4
+Concurrency, 114
+6.5
+A Sample State Model, 118
+6.6
+Relation of Class and State Models, 123
+6.7
+Practical Tips, 124
+6.8
+Chapter Summary, 125
+Bibliographic Notes, 126
+References, 126
+Exercises, 126
+Chapter 7
+Interaction Modeling
+131
+7.1
+Use Case Models, 131
+7.2
+Sequence Models, 136
+7.3
+Activity Models, 140
+7.4
+Chapter Summary, 144
+Bibliographic Notes, 144
+References, 145
+Exercises, 145
+Chapter 8
+Advanced Interaction Modeling
+147
+8.1
+Use Case Relationships, 147
+8.2
+Procedural Sequence Models, 152
+8.3
+Special Constructs for Activity Models, 154
+8.4
+Chapter Summary, 157
+References, 157
+Exercises, 158
+Chapter 9
+Concepts Summary
+161
+9.1
+Class Model, 161
+9.2
+State Model, 161
+9.3
+Interaction Model, 162
+9.4
+Relationship Among the Models, 162
+Part 2: Analysis and Design
+165
+Chapter 10
+Process Overview
+167
+10.1
+Development Stages, 167
+10.2
+Development Life Cycle, 170
+10.3
+Chapter Summary, 171
+Bibliographic Notes, 172
+Exercises, 172
+
+--- PDF Page 9 ---
+viii
+Contents
+Chapter 11
+System Conception
+173
+11.1
+Devising a System Concept, 173
+11.2
+Elaborating a Concept, 174
+11.3
+Preparing a Problem Statement, 176
+11.4
+Chapter Summary, 178
+Exercises, 179
+Chapter 12
+Domain Analysis
+181
+12.1
+Overview of Analysis, 181
+12.2
+Domain Class Model, 183
+12.3
+Domain State Model, 201
+12.4
+Domain Interaction Model, 204
+12.5
+Iterating the Analysis, 204
+12.6
+Chapter Summary, 206
+Bibliographic Notes, 206
+References, 207
+Exercises, 207
+Chapter 13
+Application Analysis
+216
+13.1
+Application Interaction Model, 216
+13.2
+Application Class Model, 224
+13.3
+Application State Model, 227
+13.4
+Adding Operations, 233
+13.5
+Chapter Summary, 234
+Bibliographic Notes, 236
+References, 236
+Exercises, 236
+Chapter 14
+System Design
+240
+14.1
+Overview of System Design, 240
+14.2
+Estimating Performance, 241
+14.3
+Making a Reuse Plan, 242
+14.4
+Breaking a System into Subsystems, 244
+14.5
+Identifying Concurrency, 246
+14.6
+Allocation of Subsystems, 248
+14.7
+Management of Data Storage, 250
+14.8
+Handling Global Resources, 252
+14.9
+Choosing a Software Control Strategy, 253
+14.10 Handling Boundary Conditions, 255
+14.11 Setting Trade-off Priorities, 255
+14.12 Common Architectural Styles, 256
+14.13 Architecture of the ATM System, 261
+14.14 Chapter Summary, 262
+
+--- PDF Page 10 ---
+Contents
+ix
+Bibliographic Notes, 264
+References, 264
+Exercises, 264
+Chapter 15
+Class Design
+270
+15.1
+Overview of Class Design, 270
+15.2
+Bridging the Gap, 271
+15.3
+Realizing Use Cases, 272
+15.4
+Designing Algorithms, 274
+15.5
+Recursing Downward, 279
+15.6
+Refactoring, 280
+15.7
+Design Optimization, 280
+15.8
+Reification of Behavior, 284
+15.9
+Adjustment of Inheritance, 284
+15.10 Organizing a Class Design, 288
+15.11 ATM Example, 290
+15.12 Chapter Summary, 290
+Bibliographic Notes, 292
+References, 293
+Exercises, 293
+Chapter 16
+Process Summary
+298
+16.1
+System Conception, 299
+16.2
+Analysis, 299
+16.3
+Design, 300
+Part 3: Implementation
+301
+Chapter 17
+Implementation Modeling
+303
+17.1
+Overview of Implementation, 303
+17.2
+Fine-tuning Classes, 303
+17.3
+Fine-tuning Generalizations, 305
+17.4
+Realizing Associations, 306
+17.5
+Testing, 310
+17.6
+Chapter Summary, 312
+Bibliographic Notes, 312
+References, 313
+Exercises, 313
+Chapter 18
+OO Languages
+314
+18.1
+Introduction, 314
+18.2
+Abbreviated ATM Model, 317
+18.3
+Implementing Structure, 317
+18.4
+Implementing Functionality, 331
+18.5
+Practical Tips, 341
+
+--- PDF Page 11 ---
+x
+Contents
+18.6
+Chapter Summary, 342
+Bibliographic Notes, 343
+References, 343
+Exercises, 344
+Chapter 19
+Databases
+348
+19.1
+Introduction, 348
+19.2
+Abbreviated ATM Model, 352
+19.3
+Implementing Structure—Basic, 352
+19.4
+Implementing Structure—Advanced, 360
+19.5
+Implementing Structure for the ATM Example, 363
+19.6
+Implementing Functionality, 366
+19.7
+Object-Oriented Databases, 370
+19.8
+Practical Tips, 371
+19.9
+Chapter Summary, 372
+Bibliographic Notes, 373
+References, 373
+Exercises, 374
+Chapter 20
+Programming Style
+380
+20.1
+Object-Oriented Style, 380
+20.2
+Reusability, 380
+20.3
+Extensibility, 384
+20.4
+Robustness, 385
+20.5
+Programming-in-the-Large, 387
+20.6
+Chapter Summary, 390
+Bibliographic Notes, 391
+References, 391
+Exercises, 391
+Part 4: Software Engineering
+393
+Chapter 21
+Iterative Development
+395
+21.1
+Overview of Iterative Development, 395
+21.2
+Iterative Development vs. Waterfall, 395
+21.3
+Iterative Development vs. Rapid Prototyping, 396
+21.4
+Iteration Scope, 397
+21.5
+Performing an Iteration, 398
+21.6
+Planning the Next Iteration, 399
+21.7
+Modeling and Iterative Development, 399
+21.8
+Identifying Risks, 400
+21.9
+Chapter Summary, 401
+Bibliographic Notes, 402
+References, 402
+
+--- PDF Page 12 ---
+Contents
+xi
+Chapter 22
+Managing Models
+403
+22.1
+Overview of Managing Models, 403
+22.2
+Kinds of Models, 403
+22.3
+Modeling Pitfalls, 404
+22.4
+Modeling Sessions, 406
+22.5
+Organizing Personnel, 409
+22.6
+Learning Techniques, 410
+22.7
+Teaching Techniques, 410
+22.8
+Tools, 411
+22.9
+Estimating Modeling Effort, 413
+22.10 Chapter Summary, 414
+Bibliographic Notes, 414
+References, 415
+Chapter 23
+Legacy Systems
+416
+23.1
+Reverse Engineering, 416
+23.2
+Building the Class Model, 418
+23.3
+Building the Interaction Model, 419
+23.4
+Building the State Model, 420
+23.5
+Reverse Engineering Tips, 420
+23.6
+Wrapping, 421
+23.7
+Maintenance, 422
+23.8
+Chapter Summary, 422
+Bibliographic Notes, 423
+References, 424
+Appendix A
+UML Graphical Notation
+425
+Appendix B
+Glossary
+426
+Answers to Selected Exercises
+441
+Index
+469
+
+--- PDF Page 13 ---
+This page intentionally left blank
+
+--- PDF Page 14 ---
+xiii
+Preface
+Welcome to the second edition of Object-Oriented Modeling and Design. Much has changed
+since we nished the rst book (1991). Back then object-oriented (OO) technology was con-
+sidered new. Despite the excitement and enthusiasm, there was concern whether OO was re-
+ally practical or just a passing fad. Consider all that has changed:
+■
+OO languages. C++ is now established and Java has also become popular. The domi-
+nant programming languages are now OO.
+■
+OO databases. Somewhat surprisingly, OO databases have faded, but relational data-
+bases are now including some OO features.
+■
+OO modeling. The Unified Modeling Language (UML) standard from the Object Man-
+agement Group has consolidated the multiple competing notations.
+■
+OO methodology. Development methodologies now routinely incorporate OO ideas
+and concepts.
+OO technology has truly become part of the computing mainstream. OO technology is no
+longer the exception; rather it is the usual practice.
+What You Will Find
+This book presents an object-oriented approach to software development based on modeling
+objects from the real world and then using the model to build a language-independent design
+organized around those objects. Object-oriented modeling and design promote better under-
+standing of requirements, cleaner designs, and more maintainable systems. We describe a set
+of object-oriented concepts and a language-independent graphical notation that can be used
+to analyze problem requirements, design a solution to the problem, and then implement the
+solution in a programming language or database. Our approach allows the same concepts and
