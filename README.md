@@ -8,6 +8,8 @@
 
 **Scholar AI** is an offline, privacy-first conversational textbook assistant designed specifically for engineering curricula. Built to assist computer science students studying **Object-Oriented Modeling and Design with UML**, Scholar AI grounds every answer directly in course textbook content using **Retrieval-Augmented Generation (RAG)**—completely eliminating external cloud dependencies, paid API tokens, and subscription gates.
 <img width="1917" height="913" alt="image" src="https://github.com/user-attachments/assets/7f531d36-a6f8-43d2-8814-912e25c5c52a" />
+<img width="1917" height="918" alt="image" src="https://github.com/user-attachments/assets/a24ee1fb-1f53-402b-bed2-0d6b9fd198d3" />
+
 
 ---
 
